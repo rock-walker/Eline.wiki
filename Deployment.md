@@ -1,7 +1,10 @@
 ## restore database from Code First:
 
 just call in Package Console the next command:
+
 _update-database -ProjectName EL.EntityModels_
+
+***
 
 The next one, if you want to start clear history of migrations:
 
