@@ -8,7 +8,7 @@ _update-database -ProjectName EL.EntityModels_
 
 The next one, if you want to start clear history of migrations:
 
-add-migration -Name ElinMigration -ProjectName EL.EntityModels -ConfigurationTypeName EL.EntityModels.Contexts._Migrations.Configuration (if needed)
+_add-migration -Name ElinMigration -ProjectName EL.EntityModels -ConfigurationTypeName EL.EntityModels.Contexts._Migrations.Configuration_ (if needed)
 
 then call again command "**update-database**".
 
